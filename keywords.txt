@@ -1,0 +1,37 @@
+#######################################
+# IDE Map for Reefwing AVA Remote
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+AVAMotors	KEYWORD1
+AVAAcebottMotors	KEYWORD1
+ava_robot	KEYWORD1
+ava_callbacks	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+drive	KEYWORD2
+slide	KEYWORD2
+avaReport	KEYWORD2
+ava_init	KEYWORD2
+ava_name_task	KEYWORD2
+ava_receive	KEYWORD2
+ava_tick	KEYWORD2
+ava_link_lost	KEYWORD2
+ava_is_moving	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+AVA_FAILSAFE_MS	LITERAL1
+AVA_APP_MS	LITERAL1
+AVA_MESSAGE_MS	LITERAL1
+AVA_HELLO_MS	LITERAL1
+AVA_TASK_COUNT	LITERAL1
