@@ -15,11 +15,12 @@ The library can be downloaded using the Arduino IDE Library Manager, or directly
 
 ## Which app version
 
-- **AVA BLE Remote 1.5,** on the App Store now, connects to the DFRobot Bluno and Romeo BLE. The SerialRobot
-  sketch accepts every command it sends: the four directions, the speed keys and slider, and the tasks.
-- **AVA BLE Remote 2.0** is under review by Apple, and replaces 1.5 on the App Store once it is approved.
-  It connects to every board below and adds the failsafe, smooth steering, sliding sideways, charts of the
-  robot's readings and custom commands. The sections of this page about those describe 2.0.
+- **AVA BLE Remote 2.0** is on the App Store now, and needs iOS 26, iPadOS 26 or watchOS 26. It connects to
+  every board below and adds the failsafe, smooth steering, sliding sideways, charts of the robot's readings
+  and custom commands. The sections of this page about those describe 2.0.
+- **AVA BLE Remote 1.5** is the version it replaced, and is still on devices that have not updated. It
+  connects to the DFRobot Bluno and Romeo BLE. The SerialRobot sketch accepts every command it sends: the
+  four directions, the speed keys and slider, and the tasks.
 
 2.0 also brings these to any robot running one of this library's sketches:
 
