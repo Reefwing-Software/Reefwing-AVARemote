@@ -3,8 +3,9 @@
 # Reefwing AVA Remote
 
 The Reefwing AVA Remote library lets an Arduino robot be driven over Bluetooth Low Energy by the
-[AVA BLE Remote](https://apps.apple.com/au/app/ava-ble-remote/id1073023233) app for iPhone. It has a sketch
-for each kind of board, and both sketches run the same protocol code, `src/ava_protocol.c`.
+[AVA BLE Remote](https://apps.apple.com/au/app/ava-ble-remote/id1073023233) app for iPhone, iPad and Apple
+Watch. It has a sketch for each kind of board, and both sketches run the same protocol code,
+`src/ava_protocol.c`.
 
 The robot drives forward, back, left and right at a speed set from the app, and runs up to ten tasks of its
 own, such as Patrol. A failsafe stops the motors if the app goes silent while the robot is moving.
@@ -16,21 +17,32 @@ The library can be downloaded using the Arduino IDE Library Manager, or directly
 
 - **AVA BLE Remote 1.5,** on the App Store now, connects to the DFRobot Bluno and Romeo BLE. The SerialRobot
   sketch accepts every command it sends: the four directions, the speed keys and slider, and the tasks.
-- **AVA BLE Remote 2.0,** not yet released, connects to every board below and adds the failsafe, smooth
-  steering, sliding sideways, charts of the robot's readings and custom commands. The sections of this page
-  about those describe 2.0.
+- **AVA BLE Remote 2.0** is under review by Apple, and replaces 1.5 on the App Store once it is approved.
+  It connects to every board below and adds the failsafe, smooth steering, sliding sideways, charts of the
+  robot's readings and custom commands. The sections of this page about those describe 2.0.
+
+2.0 also brings these to any robot running one of this library's sketches:
+
+- **iPad.** The robot, its charts and its messages on one screen.
+- **Apple Watch.** Hold a direction to drive and turn the Digital Crown for speed. The watch connects
+  straight to the robot.
+- **Home Screen widget, Live Activity, Control Center and Siri.** Run a task or stop the robot without
+  opening the app.
+- **Several robots.** Each is saved with its own name, key map, tasks and commands.
+- **A demo robot.** Try the whole app before any board is wired.
 
 ## Boards
 
 | Board | Sketch | Bluetooth | Tested on the board |
 | --- | --- | --- | --- |
-| DFRobot Bluno, Romeo BLE | SerialRobot | Built in | Compiles, not yet tested |
+| DFRobot Bluno, Romeo BLE | SerialRobot | Built in | Yes, on a Bluno |
 | UNO or Nano with an HM-10 module (Jaycar XC4382) | SerialRobot, with `USE_HM10` set to 1 | Module on pins 10 and 11 | Yes, on an UNO |
-| Arduino UNO R4 WiFi, Nano 33 BLE Rev2 | BluetoothRobot | Built in. Needs the ArduinoBLE library | Compiles, not yet tested |
-| Seeed XIAO ESP32S3 | BluetoothRobot | Built in. Fit the antenna. Works with ESP32 board package 3 or 4 | Compiles, not yet tested |
-| Raspberry Pi Pico 2 W | BluetoothRobot | Built in. Needs a board package and a menu setting, below | Compiles, not yet tested |
+| Arduino UNO R4 WiFi, Nano 33 BLE Rev2 | BluetoothRobot | Built in. Needs the ArduinoBLE library | Yes, on both |
+| Seeed XIAO ESP32S3 | BluetoothRobot | Built in. Fit the antenna. Works with ESP32 board package 3 or 4 | Yes |
+| Raspberry Pi Pico 2 W | BluetoothRobot | Built in. Needs a board package and a menu setting, below | Yes |
 | Acebott ESP32 car, such as the QD001 | BluetoothRobot, with `USE_ACEBOTT_CAR` set to 1 | Built in. See below | Yes, on a QD001 |
-| Arduino UNO Q | Not supported | Its Bluetooth belongs to the board's Linux side, out of a sketch's reach | |
+
+Every row compiles, and has been tested with AVA BLE Remote 2.0 on the board named.
 
 ## Version History
 
